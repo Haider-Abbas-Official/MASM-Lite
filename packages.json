@@ -1,0 +1,52 @@
+[
+  {
+    "name": "vc",
+    "url": "https://download.visualstudio.microsoft.com/download/pr/68398668-2749-47a9-a7be-0f777acfa4bf/e499fd14980d689529493bee2341c13b9db50637fd3df03ceb146024174c1d53/Microsoft.VC.14.44.17.14.Tools.HostX64.TargetX86.base.vsix",
+    "sha256": "e499fd14980d689529493bee2341c13b9db50637fd3df03ceb146024174c1d53",
+    "files": {
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/mspdbsrv.exe": "mspdbsrv.exe",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/msvcp140_1.dll": "msvcp140_1.dll",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/msvcp140_2.dll": "msvcp140_2.dll",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/mspdbcmf.exe": "mspdbcmf.exe",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/vcruntime140.dll": "vcruntime140.dll",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/vcruntime140_1.dll": "vcruntime140_1.dll",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/ml.exe": "ml.exe",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/tbbmalloc.dll": "tbbmalloc.dll",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/mspdb140.dll": "mspdb140.dll",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/vcruntime140_threads.dll": "vcruntime140_threads.dll",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/cvtres.exe": "cvtres.exe",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/msvcp140.dll": "msvcp140.dll",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/msvcp140_codecvt_ids.dll": "msvcp140_codecvt_ids.dll",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/link.exe": "link.exe",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/msvcp140_atomic_wait.dll": "msvcp140_atomic_wait.dll",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/msobj140.dll": "msobj140.dll",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/mspdbcore.dll": "mspdbcore.dll",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/mspdbst.dll": "mspdbst.dll"
+    }
+  },
+  {
+    "name": "res",
+    "url": "https://download.visualstudio.microsoft.com/download/pr/68398668-2749-47a9-a7be-0f777acfa4bf/bd9119445ddea31f78185691f1b55376ec99bc06fa9f04fb7bba83904ed8b377/Microsoft.VC.14.44.17.14.Tools.HostX64.TargetX86.Res.base.enu.vsix",
+    "sha256": "bd9119445ddea31f78185691f1b55376ec99bc06fa9f04fb7bba83904ed8b377",
+    "files": {
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/1033/linkui.dll": "1033/linkui.dll",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/1033/cvtresui.dll": "1033/cvtresui.dll",
+      "Contents/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x86/1033/mspdbcmfui.dll": "1033/mspdbcmfui.dll"
+    }
+  },
+  {
+    "name": "Irvine",
+    "url": "https://asmirvine.com/gettingStartedVS2022/Irvine.zip",
+    "sha256": "91f08e4dacf517cbe14b08f9af5ac3cdd676dbab8e452671baa81443b3c0d881",
+    "files": {
+      "Irvine/GraphWin.inc": "GraphWin.inc",
+      "Irvine/Irvine32.inc": "Irvine32.inc",
+      "Irvine/Irvine32.lib": "Irvine32.lib",
+      "Irvine/Kernel32.Lib": "Kernel32.Lib",
+      "Irvine/Macros.inc": "Macros.inc",
+      "Irvine/SmallWin.inc": "SmallWin.inc",
+      "Irvine/User32.Lib": "User32.Lib",
+      "Irvine/VirtualKeys.inc": "VirtualKeys.inc"
+    }
+  }
+]
